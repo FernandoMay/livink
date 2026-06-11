@@ -2,7 +2,7 @@ import 'package:flutter/cupertino.dart';
 
 class LivTheme {
   static CupertinoThemeData getThemeData() {
-    const primaryColor = Color.fromRGBO(97, 0, 68, 0.9);
+    const primaryColor = Color(0xFFFF6B6B);
     const secondaryColor = CupertinoColors.white;
 
     return const CupertinoThemeData(

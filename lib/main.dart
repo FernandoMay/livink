@@ -1,4 +1,5 @@
 import 'package:flutter/cupertino.dart';
+import 'package:flutter/material.dart' as material;
 import 'package:livink/theme.dart';
 import 'package:livink/view.dart';
 
@@ -11,9 +12,18 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return CupertinoApp(
+    return material.MaterialApp(
+      title: 'Livink',
+      theme: material.ThemeData(
+        colorScheme: material.ColorScheme.fromSeed(
+          seedColor: const Color(0xFFFF6B6B),
+        ),
+      ),
+      builder: (context, child) => CupertinoTheme(
+        data: LivTheme.getThemeData(),
+        child: child!,
+      ),
       home: const ProductSearchView(),
-      theme: LivTheme.getThemeData(),
     );
   }
 }
