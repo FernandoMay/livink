@@ -1,34 +1,16 @@
-# Livink
+# livink
 
-Flutter product search app with Cupertino UI.
+A new Flutter project.
 
-**Brand:** Livink — product discovery  
-**Primary Color:** Coral (#FF6B6B)
+## Getting Started
 
-## Stack
+This project is a starting point for a Flutter application.
 
-- **Flutter** — Cross-platform mobile app (Material 3 with Cupertino widgets)
-- **HTTP** — REST API communication
-- **Mockito** — Unit testing
+A few resources to get you started if this is your first Flutter project:
 
-## Quick Start
+- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-```bash
-flutter pub get
-flutter run
-```
-
-## Testing
-
-```bash
-flutter test
-```
-
-## CI/CD
-
-GitHub Actions workflow at `.github/workflows/flutter.yml` runs on every push/PR to `main`:
-
-- `flutter pub get`
-- `flutter analyze`
-- `flutter test`
-- `flutter build apk --debug`
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
